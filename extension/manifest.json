@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Helium Ext Bridge",
+  "short_name": "Helium Ext",
+  "version": "0.2.0",
+  "description": "Local bridge that lets the helium-ext CLI toggle extensions and manage tab groups live.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwhFLY/c3KUOIZNflfDsMwtmjWLjgN1NEDPUy8Ygx336UlMpCVQF+tESEJbNqgizIYz0yCTEaNtIQHBBsZ1bFkTEcmqvSHp8bbH9oV1gGrs13dFCCnJKJVIUn+3EjHeXK4PtCAqgXxFMdgtyB6m1JSk+GH3xK/OulC2AzDl7ZITNEfMFRLS3dFuP3cWWFMjYEBLv7BecijaJJWFJTZqkFNGeHtluKOo9U8OH4bX1mfu3cLd0bjW7LnLNIqVSVIPQqsX6PQsjsOs4fH2JxUj+KRGFGP48g0AAFZYJUEOrbAdXwGZPaVlbxETCYTHom9PrY29E91BsyvuuAQpZX1tRx4QIDAQAB",
+  "permissions": [
+    "management",
+    "nativeMessaging",
+    "alarms",
+    "storage",
+    "tabs",
+    "tabGroups"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
